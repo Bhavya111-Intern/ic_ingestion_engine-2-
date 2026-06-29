@@ -1,0 +1,211 @@
+2026-06-29 16:54:58 [    INFO] database - Connected to database: ic_database.db
+2026-06-29 16:54:58 [   ERROR] database - Schema file not found: schema_ingestion.sql
+2026-06-29 16:56:32 [    INFO] database - Connected to database: ic_database.db
+2026-06-29 16:56:32 [    INFO] database - Schema applied from: schema_ingestion.sql
+2026-06-29 16:56:32 [    INFO] plugin_registry - Discovered plugin: CSV (priority=90)
+2026-06-29 16:56:33 [    INFO] plugin_registry - Discovered plugin: DigiKey (priority=20)
+2026-06-29 16:56:33 [    INFO] plugin_registry - Discovered plugin: LCSC (priority=10)
+2026-06-29 16:56:33 [    INFO] plugin_registry - Discovered plugin: Mouser (priority=15)
+2026-06-29 16:56:33 [    INFO] plugin_registry - Loaded 4 plugins: ['LCSC', 'Mouser', 'DigiKey', 'CSV']
+2026-06-29 16:56:33 [    INFO] plugin_registry - Plugin available: LCSC
+2026-06-29 16:56:33 [    INFO] plugin_registry - Plugin available: Mouser
+2026-06-29 16:56:33 [    INFO] plugin_registry - Plugin available: DigiKey
+2026-06-29 16:56:33 [    INFO] plugin_registry - Plugin unavailable: CSV
+2026-06-29 16:56:33 [    INFO] ingestion_engine - Started plugin: LCSC
+2026-06-29 16:56:33 [    INFO] ingestion_engine - Started plugin: Mouser
+2026-06-29 16:56:33 [    INFO] plugins.digikey_plugin - DigiKey: Authenticating via OAuth2...
+2026-06-29 16:56:34 [   ERROR] plugins.digikey_plugin - DigiKey: Auth failed 401 — {"ErrorResponseVersion":"3.0.0.0","StatusCode": 401,"ErrorMessage":"Invalid clientId","ErrorDetails":"client_id form parameter has  incorrect value. Send valid client_id","RequestId":"2fd662e3-ac61-46
+2026-06-29 16:56:34 [    INFO] ingestion_engine - Started plugin: DigiKey
+2026-06-29 16:56:34 [    INFO] ingestion_engine - Active plugins: ['LCSC', 'Mouser', 'DigiKey']
+2026-06-29 16:56:34 [    INFO] ingestion_engine - Processing 1/21: TPS54302
+2026-06-29 16:56:34 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:34 [    INFO] ingestion_engine - INGESTING: TPS54302 | Texas Instruments | Power IC
+2026-06-29 16:56:34 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:34 [    INFO] database - Inserted ic_master id=1 for TPS54302
+2026-06-29 16:56:34 [    INFO] ingestion_engine - Querying LCSC for TPS54302
+2026-06-29 16:56:34 [    INFO] plugins.lcsc_plugin - LCSC search for: TPS54302
+2026-06-29 16:56:35 [    INFO] plugins.lcsc_plugin - LCSC HTTP 403 (668ms) for TPS54302
+2026-06-29 16:56:35 [   ERROR] ingestion_engine - LCSC failed for TPS54302: CHECK constraint failed: api_source IN ('DigiKey', 'Mouser', 'DigiKey_Substitution')
+2026-06-29 16:56:35 [    INFO] ingestion_engine - Querying Mouser for TPS54302
+2026-06-29 16:56:35 [    INFO] plugins.mouser_plugin - Mouser search for: TPS54302
+2026-06-29 16:56:38 [    INFO] plugins.mouser_plugin - Mouser HTTP 200 (2474ms) for TPS54302
+2026-06-29 16:56:38 [ WARNING] plugins.mouser_plugin - Mouser API: Invalid unique identifier.
+2026-06-29 16:56:38 [    INFO] ingestion_engine - Mouser: No results for TPS54302
+2026-06-29 16:56:38 [    INFO] ingestion_engine - Querying DigiKey for TPS54302 (display only)
+2026-06-29 16:56:38 [    INFO] plugins.digikey_plugin - DigiKey: Authenticating via OAuth2...
+2026-06-29 16:56:39 [   ERROR] plugins.digikey_plugin - DigiKey: Auth failed 401 — {"ErrorResponseVersion":"3.0.0.0","StatusCode": 401,"ErrorMessage":"Invalid clientId","ErrorDetails":"client_id form parameter has  incorrect value. Send valid client_id","RequestId":"1aa2129c-63fe-47
+2026-06-29 16:56:39 [ WARNING] database - API error logged: [DigiKey] network_error — Authentication failed
+2026-06-29 16:56:39 [    INFO] ingestion_engine - COMPLETE: TPS54302 — 0 parts, 0 subs, 0 sheets from [] (2 errors)
+2026-06-29 16:56:40 [    INFO] ingestion_engine - Processing 2/21: LM1117
+2026-06-29 16:56:40 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:40 [    INFO] ingestion_engine - INGESTING: LM1117 | Texas Instruments | Power IC
+2026-06-29 16:56:40 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:40 [    INFO] database - Inserted ic_master id=2 for LM1117
+2026-06-29 16:56:40 [    INFO] ingestion_engine - Querying LCSC for LM1117
+2026-06-29 16:56:40 [    INFO] plugins.lcsc_plugin - LCSC search for: LM1117
+2026-06-29 16:56:40 [    INFO] plugins.lcsc_plugin - LCSC HTTP 403 (200ms) for LM1117
+2026-06-29 16:56:40 [   ERROR] ingestion_engine - LCSC failed for LM1117: CHECK constraint failed: api_source IN ('DigiKey', 'Mouser', 'DigiKey_Substitution')
+2026-06-29 16:56:40 [    INFO] ingestion_engine - Querying Mouser for LM1117
+2026-06-29 16:56:40 [    INFO] plugins.mouser_plugin - Mouser search for: LM1117
+2026-06-29 16:56:41 [    INFO] plugins.mouser_plugin - Mouser HTTP 200 (819ms) for LM1117
+2026-06-29 16:56:41 [ WARNING] plugins.mouser_plugin - Mouser API: Invalid unique identifier.
+2026-06-29 16:56:41 [    INFO] ingestion_engine - Mouser: No results for LM1117
+2026-06-29 16:56:41 [    INFO] ingestion_engine - Querying DigiKey for LM1117 (display only)
+2026-06-29 16:56:41 [    INFO] plugins.digikey_plugin - DigiKey: Authenticating via OAuth2...
+2026-06-29 16:56:42 [   ERROR] plugins.digikey_plugin - DigiKey: Auth failed 401 — {"ErrorResponseVersion":"3.0.0.0","StatusCode": 401,"ErrorMessage":"Invalid clientId","ErrorDetails":"client_id form parameter has  incorrect value. Send valid client_id","RequestId":"d5c41ec0-5799-46
+2026-06-29 16:56:42 [ WARNING] database - API error logged: [DigiKey] network_error — Authentication failed
+2026-06-29 16:56:42 [    INFO] ingestion_engine - COMPLETE: LM1117 — 0 parts, 0 subs, 0 sheets from [] (2 errors)
+2026-06-29 16:56:43 [    INFO] ingestion_engine - Processing 3/21: M24C02
+2026-06-29 16:56:43 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:43 [    INFO] ingestion_engine - INGESTING: M24C02 | STMicroelectronics | Memory IC
+2026-06-29 16:56:43 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:43 [    INFO] database - Inserted ic_master id=3 for M24C02
+2026-06-29 16:56:43 [    INFO] ingestion_engine - Querying LCSC for M24C02
+2026-06-29 16:56:43 [    INFO] plugins.lcsc_plugin - LCSC search for: M24C02
+2026-06-29 16:56:43 [    INFO] plugins.lcsc_plugin - LCSC HTTP 403 (187ms) for M24C02
+2026-06-29 16:56:43 [   ERROR] ingestion_engine - LCSC failed for M24C02: CHECK constraint failed: api_source IN ('DigiKey', 'Mouser', 'DigiKey_Substitution')
+2026-06-29 16:56:43 [    INFO] ingestion_engine - Querying Mouser for M24C02
+2026-06-29 16:56:43 [    INFO] plugins.mouser_plugin - Mouser search for: M24C02
+2026-06-29 16:56:44 [    INFO] plugins.mouser_plugin - Mouser HTTP 200 (724ms) for M24C02
+2026-06-29 16:56:44 [ WARNING] plugins.mouser_plugin - Mouser API: Invalid unique identifier.
+2026-06-29 16:56:44 [    INFO] ingestion_engine - Mouser: No results for M24C02
+2026-06-29 16:56:44 [    INFO] ingestion_engine - Querying DigiKey for M24C02 (display only)
+2026-06-29 16:56:44 [    INFO] plugins.digikey_plugin - DigiKey: Authenticating via OAuth2...
+2026-06-29 16:56:45 [   ERROR] plugins.digikey_plugin - DigiKey: Auth failed 401 — {"ErrorResponseVersion":"3.0.0.0","StatusCode": 401,"ErrorMessage":"Invalid clientId","ErrorDetails":"client_id form parameter has  incorrect value. Send valid client_id","RequestId":"77ea653f-d3e3-49
+2026-06-29 16:56:45 [ WARNING] database - API error logged: [DigiKey] network_error — Authentication failed
+2026-06-29 16:56:45 [    INFO] ingestion_engine - COMPLETE: M24C02 — 0 parts, 0 subs, 0 sheets from [] (2 errors)
+2026-06-29 16:56:46 [    INFO] ingestion_engine - Processing 4/21: AT24C256
+2026-06-29 16:56:46 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:46 [    INFO] ingestion_engine - INGESTING: AT24C256 | Microchip | Memory IC
+2026-06-29 16:56:46 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:46 [    INFO] database - Inserted ic_master id=4 for AT24C256
+2026-06-29 16:56:46 [    INFO] ingestion_engine - Querying LCSC for AT24C256
+2026-06-29 16:56:46 [    INFO] plugins.lcsc_plugin - LCSC search for: AT24C256
+2026-06-29 16:56:46 [    INFO] plugins.lcsc_plugin - LCSC HTTP 403 (233ms) for AT24C256
+2026-06-29 16:56:46 [   ERROR] ingestion_engine - LCSC failed for AT24C256: CHECK constraint failed: api_source IN ('DigiKey', 'Mouser', 'DigiKey_Substitution')
+2026-06-29 16:56:47 [    INFO] ingestion_engine - Querying Mouser for AT24C256
+2026-06-29 16:56:47 [    INFO] plugins.mouser_plugin - Mouser search for: AT24C256
+2026-06-29 16:56:48 [    INFO] plugins.mouser_plugin - Mouser HTTP 200 (823ms) for AT24C256
+2026-06-29 16:56:48 [ WARNING] plugins.mouser_plugin - Mouser API: Invalid unique identifier.
+2026-06-29 16:56:48 [    INFO] ingestion_engine - Mouser: No results for AT24C256
+2026-06-29 16:56:48 [    INFO] ingestion_engine - Querying DigiKey for AT24C256 (display only)
+2026-06-29 16:56:48 [    INFO] plugins.digikey_plugin - DigiKey: Authenticating via OAuth2...
+2026-06-29 16:56:48 [   ERROR] plugins.digikey_plugin - DigiKey: Auth failed 401 — {"ErrorResponseVersion":"3.0.0.0","StatusCode": 401,"ErrorMessage":"Invalid clientId","ErrorDetails":"client_id form parameter has  incorrect value. Send valid client_id","RequestId":"afb0e91f-24db-47
+2026-06-29 16:56:48 [ WARNING] database - API error logged: [DigiKey] network_error — Authentication failed
+2026-06-29 16:56:48 [    INFO] ingestion_engine - COMPLETE: AT24C256 — 0 parts, 0 subs, 0 sheets from [] (2 errors)
+2026-06-29 16:56:49 [    INFO] ingestion_engine - Processing 5/21: W25Q32JV
+2026-06-29 16:56:49 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:49 [    INFO] ingestion_engine - INGESTING: W25Q32JV | Winbond | Flash IC
+2026-06-29 16:56:49 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:49 [    INFO] database - Inserted ic_master id=5 for W25Q32JV
+2026-06-29 16:56:49 [    INFO] ingestion_engine - Querying LCSC for W25Q32JV
+2026-06-29 16:56:49 [    INFO] plugins.lcsc_plugin - LCSC search for: W25Q32JV
+2026-06-29 16:56:50 [    INFO] plugins.lcsc_plugin - LCSC HTTP 403 (167ms) for W25Q32JV
+2026-06-29 16:56:50 [   ERROR] ingestion_engine - LCSC failed for W25Q32JV: CHECK constraint failed: api_source IN ('DigiKey', 'Mouser', 'DigiKey_Substitution')
+2026-06-29 16:56:50 [    INFO] ingestion_engine - Querying Mouser for W25Q32JV
+2026-06-29 16:56:50 [    INFO] plugins.mouser_plugin - Mouser search for: W25Q32JV
+2026-06-29 16:56:51 [    INFO] plugins.mouser_plugin - Mouser HTTP 200 (737ms) for W25Q32JV
+2026-06-29 16:56:51 [ WARNING] plugins.mouser_plugin - Mouser API: Invalid unique identifier.
+2026-06-29 16:56:51 [    INFO] ingestion_engine - Mouser: No results for W25Q32JV
+2026-06-29 16:56:51 [    INFO] ingestion_engine - Querying DigiKey for W25Q32JV (display only)
+2026-06-29 16:56:51 [    INFO] plugins.digikey_plugin - DigiKey: Authenticating via OAuth2...
+2026-06-29 16:56:52 [   ERROR] plugins.digikey_plugin - DigiKey: Auth failed 401 — {"ErrorResponseVersion":"3.0.0.0","StatusCode": 401,"ErrorMessage":"Invalid clientId","ErrorDetails":"client_id form parameter has  incorrect value. Send valid client_id","RequestId":"6130731b-e2be-41
+2026-06-29 16:56:52 [ WARNING] database - API error logged: [DigiKey] network_error — Authentication failed
+2026-06-29 16:56:52 [    INFO] ingestion_engine - COMPLETE: W25Q32JV — 0 parts, 0 subs, 0 sheets from [] (2 errors)
+2026-06-29 16:56:53 [    INFO] ingestion_engine - Processing 6/21: GD25Q16C
+2026-06-29 16:56:53 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:53 [    INFO] ingestion_engine - INGESTING: GD25Q16C | GigaDevice | Flash IC
+2026-06-29 16:56:53 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:53 [    INFO] database - Inserted ic_master id=6 for GD25Q16C
+2026-06-29 16:56:53 [    INFO] ingestion_engine - Querying LCSC for GD25Q16C
+2026-06-29 16:56:53 [    INFO] plugins.lcsc_plugin - LCSC search for: GD25Q16C
+2026-06-29 16:56:53 [    INFO] plugins.lcsc_plugin - LCSC HTTP 403 (174ms) for GD25Q16C
+2026-06-29 16:56:53 [   ERROR] ingestion_engine - LCSC failed for GD25Q16C: CHECK constraint failed: api_source IN ('DigiKey', 'Mouser', 'DigiKey_Substitution')
+2026-06-29 16:56:53 [    INFO] ingestion_engine - Querying Mouser for GD25Q16C
+2026-06-29 16:56:53 [    INFO] plugins.mouser_plugin - Mouser search for: GD25Q16C
+2026-06-29 16:56:54 [    INFO] plugins.mouser_plugin - Mouser HTTP 200 (731ms) for GD25Q16C
+2026-06-29 16:56:54 [ WARNING] plugins.mouser_plugin - Mouser API: Invalid unique identifier.
+2026-06-29 16:56:54 [    INFO] ingestion_engine - Mouser: No results for GD25Q16C
+2026-06-29 16:56:54 [    INFO] ingestion_engine - Querying DigiKey for GD25Q16C (display only)
+2026-06-29 16:56:54 [    INFO] plugins.digikey_plugin - DigiKey: Authenticating via OAuth2...
+2026-06-29 16:56:55 [   ERROR] plugins.digikey_plugin - DigiKey: Auth failed 401 — {"ErrorResponseVersion":"3.0.0.0","StatusCode": 401,"ErrorMessage":"Invalid clientId","ErrorDetails":"client_id form parameter has  incorrect value. Send valid client_id","RequestId":"3add16ea-d9cc-48
+2026-06-29 16:56:55 [ WARNING] database - API error logged: [DigiKey] network_error — Authentication failed
+2026-06-29 16:56:55 [    INFO] ingestion_engine - COMPLETE: GD25Q16C — 0 parts, 0 subs, 0 sheets from [] (2 errors)
+2026-06-29 16:56:56 [    INFO] ingestion_engine - Processing 7/21: TAS5805M
+2026-06-29 16:56:56 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:56 [    INFO] ingestion_engine - INGESTING: TAS5805M | Texas Instruments | Audio IC
+2026-06-29 16:56:56 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:56 [    INFO] database - Inserted ic_master id=7 for TAS5805M
+2026-06-29 16:56:56 [    INFO] ingestion_engine - Querying LCSC for TAS5805M
+2026-06-29 16:56:56 [    INFO] plugins.lcsc_plugin - LCSC search for: TAS5805M
+2026-06-29 16:56:56 [    INFO] plugins.lcsc_plugin - LCSC HTTP 403 (348ms) for TAS5805M
+2026-06-29 16:56:56 [   ERROR] ingestion_engine - LCSC failed for TAS5805M: CHECK constraint failed: api_source IN ('DigiKey', 'Mouser', 'DigiKey_Substitution')
+2026-06-29 16:56:56 [    INFO] ingestion_engine - Querying Mouser for TAS5805M
+2026-06-29 16:56:56 [    INFO] plugins.mouser_plugin - Mouser search for: TAS5805M
+2026-06-29 16:56:57 [    INFO] plugins.mouser_plugin - Mouser HTTP 200 (918ms) for TAS5805M
+2026-06-29 16:56:57 [ WARNING] plugins.mouser_plugin - Mouser API: Invalid unique identifier.
+2026-06-29 16:56:57 [    INFO] ingestion_engine - Mouser: No results for TAS5805M
+2026-06-29 16:56:57 [    INFO] ingestion_engine - Querying DigiKey for TAS5805M (display only)
+2026-06-29 16:56:57 [    INFO] plugins.digikey_plugin - DigiKey: Authenticating via OAuth2...
+2026-06-29 16:56:58 [   ERROR] plugins.digikey_plugin - DigiKey: Auth failed 401 — {"ErrorResponseVersion":"3.0.0.0","StatusCode": 401,"ErrorMessage":"Invalid clientId","ErrorDetails":"client_id form parameter has  incorrect value. Send valid client_id","RequestId":"ab8749ff-c35f-4b
+2026-06-29 16:56:58 [ WARNING] database - API error logged: [DigiKey] network_error — Authentication failed
+2026-06-29 16:56:58 [    INFO] ingestion_engine - COMPLETE: TAS5805M — 0 parts, 0 subs, 0 sheets from [] (2 errors)
+2026-06-29 16:56:59 [    INFO] ingestion_engine - Processing 8/21: ES8388
+2026-06-29 16:56:59 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:59 [    INFO] ingestion_engine - INGESTING: ES8388 | Everest | Audio IC
+2026-06-29 16:56:59 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:56:59 [    INFO] database - Inserted ic_master id=8 for ES8388
+2026-06-29 16:56:59 [    INFO] ingestion_engine - Querying LCSC for ES8388
+2026-06-29 16:56:59 [    INFO] plugins.lcsc_plugin - LCSC search for: ES8388
+2026-06-29 16:57:00 [    INFO] plugins.lcsc_plugin - LCSC HTTP 403 (188ms) for ES8388
+2026-06-29 16:57:00 [   ERROR] ingestion_engine - LCSC failed for ES8388: CHECK constraint failed: api_source IN ('DigiKey', 'Mouser', 'DigiKey_Substitution')
+2026-06-29 16:57:00 [    INFO] ingestion_engine - Querying Mouser for ES8388
+2026-06-29 16:57:00 [    INFO] plugins.mouser_plugin - Mouser search for: ES8388
+2026-06-29 16:57:01 [    INFO] plugins.mouser_plugin - Mouser HTTP 200 (807ms) for ES8388
+2026-06-29 16:57:01 [ WARNING] plugins.mouser_plugin - Mouser API: Invalid unique identifier.
+2026-06-29 16:57:01 [    INFO] ingestion_engine - Mouser: No results for ES8388
+2026-06-29 16:57:01 [    INFO] ingestion_engine - Querying DigiKey for ES8388 (display only)
+2026-06-29 16:57:01 [    INFO] plugins.digikey_plugin - DigiKey: Authenticating via OAuth2...
+2026-06-29 16:57:02 [   ERROR] plugins.digikey_plugin - DigiKey: Auth failed 401 — {"ErrorResponseVersion":"3.0.0.0","StatusCode": 401,"ErrorMessage":"Invalid clientId","ErrorDetails":"client_id form parameter has  incorrect value. Send valid client_id","RequestId":"d035278a-bef1-42
+2026-06-29 16:57:02 [ WARNING] database - API error logged: [DigiKey] network_error — Authentication failed
+2026-06-29 16:57:02 [    INFO] ingestion_engine - COMPLETE: ES8388 — 0 parts, 0 subs, 0 sheets from [] (2 errors)
+2026-06-29 16:57:03 [    INFO] ingestion_engine - Processing 9/21: CH340G
+2026-06-29 16:57:03 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:57:03 [    INFO] ingestion_engine - INGESTING: CH340G | WCH | USB IC
+2026-06-29 16:57:03 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:57:03 [    INFO] database - Inserted ic_master id=9 for CH340G
+2026-06-29 16:57:03 [    INFO] ingestion_engine - Querying LCSC for CH340G
+2026-06-29 16:57:03 [    INFO] plugins.lcsc_plugin - LCSC search for: CH340G
+2026-06-29 16:57:03 [    INFO] plugins.lcsc_plugin - LCSC HTTP 403 (285ms) for CH340G
+2026-06-29 16:57:03 [   ERROR] ingestion_engine - LCSC failed for CH340G: CHECK constraint failed: api_source IN ('DigiKey', 'Mouser', 'DigiKey_Substitution')
+2026-06-29 16:57:03 [    INFO] ingestion_engine - Querying Mouser for CH340G
+2026-06-29 16:57:03 [    INFO] plugins.mouser_plugin - Mouser search for: CH340G
+2026-06-29 16:57:04 [    INFO] plugins.mouser_plugin - Mouser HTTP 200 (1124ms) for CH340G
+2026-06-29 16:57:04 [ WARNING] plugins.mouser_plugin - Mouser API: Invalid unique identifier.
+2026-06-29 16:57:04 [    INFO] ingestion_engine - Mouser: No results for CH340G
+2026-06-29 16:57:04 [    INFO] ingestion_engine - Querying DigiKey for CH340G (display only)
+2026-06-29 16:57:04 [    INFO] plugins.digikey_plugin - DigiKey: Authenticating via OAuth2...
+2026-06-29 16:57:05 [   ERROR] plugins.digikey_plugin - DigiKey: Auth failed 401 — {"ErrorResponseVersion":"3.0.0.0","StatusCode": 401,"ErrorMessage":"Invalid clientId","ErrorDetails":"client_id form parameter has  incorrect value. Send valid client_id","RequestId":"c13d2f95-549d-44
+2026-06-29 16:57:05 [ WARNING] database - API error logged: [DigiKey] network_error — Authentication failed
+2026-06-29 16:57:05 [    INFO] ingestion_engine - COMPLETE: CH340G — 0 parts, 0 subs, 0 sheets from [] (2 errors)
+2026-06-29 16:57:06 [    INFO] ingestion_engine - Processing 10/21: CP2102N
+2026-06-29 16:57:06 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:57:06 [    INFO] ingestion_engine - INGESTING: CP2102N | Silicon Labs | USB IC
+2026-06-29 16:57:06 [    INFO] ingestion_engine - ============================================================
+2026-06-29 16:57:06 [    INFO] database - Inserted ic_master id=10 for CP2102N
+2026-06-29 16:57:06 [    INFO] ingestion_engine - Querying LCSC for CP2102N
+2026-06-29 16:57:06 [    INFO] plugins.lcsc_plugin - LCSC search for: CP2102N
+2026-06-29 16:57:07 [    INFO] plugins.lcsc_plugin - LCSC HTTP 403 (176ms) for CP2102N
+2026-06-29 16:57:07 [   ERROR] ingestion_engine - LCSC failed for CP2102N: CHECK constraint failed: api_source IN ('DigiKey', 'Mouser', 'DigiKey_Substitution')
+2026-06-29 16:57:07 [    INFO] ingestion_engine - Querying Mouser for CP2102N
+2026-06-29 16:57:07 [    INFO] plugins.mouser_plugin - Mouser search for: CP2102N
+2026-06-29 16:57:08 [    INFO] plugins.mouser_plugin - Mouser HTTP 200 (735ms) for CP2102N
+2026-06-29 16:57:08 [ WARNING] plugins.mouser_plugin - Mouser API: Invalid unique identifier.
+2026-06-29 16:57:08 [    INFO] ingestion_engine - Mouser: No results for CP2102N
+2026-06-29 16:57:08 [    INFO] ingestion_engine - Querying DigiKey for CP2102N (display only)
+2026-06-29 16:57:08 [    INFO] plugins.digikey_plugin - DigiKey: Authenticating via OAuth2...
+2026-06-29 16:57:09 [   ERROR] plugins.digikey_plugin - DigiKey: Auth failed 401 — {"ErrorResponseVersion":"3.0.0.0","StatusCode": 401,"ErrorMessage":"Invalid clientId","ErrorDetails":"client_id form parameter has  incorrect value. Send valid client_id","RequestId":"2b02c964-7ae9-41
+2026-06-29 16:57:09 [ WARNING] database - API error logged: [DigiKey] network_error — Authentication failed
+2026-06-29 16:57:09 [    INFO] ingestion_engine - COMPLETE: CP2102N — 0 parts, 0 subs, 0 sheets from [] (2 errors)
+2026-06-29 16:57:09 [    INFO] database - Database connection closed.
+2026-06-29 16:57:09 [    INFO] ingestion_engine - Engine shut down.
